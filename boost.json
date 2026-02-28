@@ -1,0 +1,9 @@
+{
+    "agents": [
+        "gemini"
+    ],
+    "skills": [
+        "wayfinder-development",
+        "pest-testing"
+    ]
+}
